@@ -1,0 +1,65 @@
+Nautilus Hotel – Function-by-function explanation
+
+1) setContactLinks (assets/js/main.js)
+Why it exists:
+- Centralizes fake business data and injects it into all pages so contact details stay consistent.
+- Makes future API integration easy by replacing one data source.
+
+2) setActiveNav (assets/js/main.js)
+Why it exists:
+- Improves UX by highlighting the current section in the navigation.
+- Helps orientation and supports accessibility with aria-current.
+
+3) toggleMobileMenu (assets/js/main.js)
+Why it exists:
+- Enables responsive navigation for smaller screens.
+- Adds keyboard/screen-reader friendly menu state via aria-expanded.
+
+4) renderCards (assets/js/main.js)
+Why it exists:
+- Reusable renderer for arrays of mock data.
+- Avoids repeated template logic and keeps JS modular.
+
+5) renderHomeModules / renderRoomsPage / renderServicesPage / renderGalleryPage (assets/js/main.js)
+Why they exist:
+- Build the dynamic sections from structured mock data.
+- Keep content maintainable and future-ready for backend/API data.
+
+6) setupFaq (assets/js/main.js)
+Why it exists:
+- Creates accessible accordion behavior for FAQ blocks.
+- Improves information scanning while keeping the page compact.
+
+7) setupRevealAnimations (assets/js/main.js)
+Why it exists:
+- Adds subtle, premium microinteractions as sections enter viewport.
+- Uses IntersectionObserver for better performance.
+
+8) setupFooterYear (assets/js/main.js)
+Why it exists:
+- Updates copyright year automatically.
+- Prevents stale footer information.
+
+9) setFieldError (assets/js/forms.js)
+Why it exists:
+- Provides consistent inline error messaging for forms.
+- Updates aria-invalid to support assistive technologies.
+
+10) isValidEmail (assets/js/forms.js)
+Why it exists:
+- Lightweight reusable email validation for multiple forms.
+
+11) bindContactForm (assets/js/forms.js)
+Why it exists:
+- Handles client-side validation and user feedback for the contact form.
+- Improves conversion quality before backend implementation.
+
+12) bindReservationFlow (assets/js/forms.js)
+Why it exists:
+- Simulates a multi-step reservation flow without backend.
+- Validates critical date logic and email quality.
+- Keeps users informed with a live reservation summary.
+
+Overall purpose:
+- The JS layer balances premium UX, accessibility, and clean structure,
+  while preparing the static site for future API/backend integration.
