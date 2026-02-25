@@ -1,0 +1,15 @@
+{
+  "name": "Nautilus Hotel Doral",
+  "short_name": "Nautilus",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f7f2ea",
+  "theme_color": "#2e251c",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
